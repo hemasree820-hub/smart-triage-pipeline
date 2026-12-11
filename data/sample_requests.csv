@@ -1,0 +1,9 @@
+id,name,priority,score
+REQ-101,  ravi kumar , HIGH ,82
+REQ-102,Ananya Rao,medium,54.5
+,Missing ID,low,30
+REQ-104,Bad Score,urgent,not_a_number
+REQ-105,Out Of Range,high,150
+REQ-106,Wrong Priority,critical,60
+REQ-107,Meera Nair,urgent,40
+REQ-108,Vikram Singh,low,25
